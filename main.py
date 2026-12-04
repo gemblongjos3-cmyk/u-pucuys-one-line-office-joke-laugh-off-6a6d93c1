@@ -15,8 +15,12 @@ OUTPUT_PATH = "/output/entry.txt"
 
 
 def get_entry() -> str:
-    """Return the winning line, byte for byte."""
-    return ENTRY
+    """Return the winning line, byte for byte.
+
+    Panel pick (8.8/10): the standup triple-wordplay beat the HR salary line
+    (8.6) on first-read laugh and tightness; see SCORECARD.md for the panel.
+    """
+    return "Our standup is the only meeting where everyone stands, nobody stands up, and nothing stands a chance."
 
 
 def main() -> None:
